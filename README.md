@@ -8,11 +8,11 @@
 
 | Platform | Version | Size | Google Direct | GitHub Release Mirror | SHA-256 |
 | -------- | ------- | ---- | ------------- | --------------------- | ------- |
-| **Windows x64** | `158.0.8127.89` | 511.64 MB | [dl.google.com](https://dl.google.com/release2/chrome/cegotz2vlsfimli3uv34l7ztzm_158.0.8127.89/158.0.8127.89_chrome_installer_uncompressed.exe) | [GitHub Release](https://v4.gh-proxy.org/https://github.com/vaesn/get-chrome-installer/releases/latest/download/x64_158.0.8127.89_chrome_installer_uncompressed.exe) | <details><summary><code>e94768730a55bfe6…</code></summary><code>e94768730a55bfe698d65899a9aa43d498a8816e7ce3b307bd9d07ac230a9371</code></details> |
-| **Windows ARM64** | `158.0.8127.89` | 440.93 MB | [dl.google.com](https://dl.google.com/release2/chrome/ads3hjcdxv4d63a4tvmbe5agceea_158.0.8127.89/158.0.8127.89_chrome_installer_uncompressed.exe) | [GitHub Release](https://v4.gh-proxy.org/https://github.com/vaesn/get-chrome-installer/releases/latest/download/arm64_158.0.8127.89_chrome_installer_uncompressed.exe) | <details><summary><code>587aaf6bc0be6a2e…</code></summary><code>587aaf6bc0be6a2e481534537af43d591764b2704b2cf029a6f7535b7fa8e643</code></details> |
-| **macOS x64** | `158.0.8127.89` | 275.86 MB | [dl.google.com](https://dl.google.com/release2/chrome/adgy6ceswc76i2cvcaufmkulok6q_158.0.8127.89/GoogleChrome-158.0.8127.89.dmg) | [GitHub Release](https://v4.gh-proxy.org/https://github.com/vaesn/get-chrome-installer/releases/latest/download/x64_GoogleChrome-158.0.8127.89.dmg) | <details><summary><code>f54426133e03ea9b…</code></summary><code>f54426133e03ea9bf8dfd2d0f9226265fba2974dddc26e8bf99cf2890de6821e</code></details> |
-| **Windows x64 (Chrome++)** | `158.0.8127.89` | N/A | — | [GitHub Release](https://v4.gh-proxy.org/https://github.com/vaesn/get-chrome-installer/releases/latest/download/x64_158.0.8127.89_chrome.7z) | N/A |
-| **Windows ARM64 (Chrome++)** | `158.0.8127.89` | N/A | — | [GitHub Release](https://v4.gh-proxy.org/https://github.com/vaesn/get-chrome-installer/releases/latest/download/arm64_158.0.8127.89_chrome.7z) | N/A |
+| **Windows x64** | `158.0.8127.108` | 512.97 MB | [dl.google.com](https://dl.google.com/release2/chrome/ix64egnrqwfhwh52e73wysmu5i_158.0.8127.108/158.0.8127.108_chrome_installer_uncompressed.exe) | [GitHub Release](https://v4.gh-proxy.org/https://github.com/vaesn/get-chrome-installer/releases/latest/download/x64_158.0.8127.108_chrome_installer_uncompressed.exe) | <details><summary><code>40f774f330cd4a5b…</code></summary><code>40f774f330cd4a5bb80bfb503219cecb3181016920d806da180786f44f9e7dfe</code></details> |
+| **Windows ARM64** | `158.0.8127.108` | 441.11 MB | [dl.google.com](https://dl.google.com/release2/chrome/hhrhvnmgrvjxlyu4w3gwqsjdga_158.0.8127.108/158.0.8127.108_chrome_installer_uncompressed.exe) | [GitHub Release](https://v4.gh-proxy.org/https://github.com/vaesn/get-chrome-installer/releases/latest/download/arm64_158.0.8127.108_chrome_installer_uncompressed.exe) | <details><summary><code>2372aea2544d526f…</code></summary><code>2372aea2544d526f1830aa9a40f22f04c76f30979e8ba8ec5cbf78abacf05024</code></details> |
+| **macOS x64** | `158.0.8127.108` | 275.88 MB | [dl.google.com](https://dl.google.com/release2/chrome/hgdum6wvjrbdpjcppwtitxcori_158.0.8127.108/GoogleChrome-158.0.8127.108.dmg) | [GitHub Release](https://v4.gh-proxy.org/https://github.com/vaesn/get-chrome-installer/releases/latest/download/x64_GoogleChrome-158.0.8127.108.dmg) | <details><summary><code>425f7b5d01b23b1a…</code></summary><code>425f7b5d01b23b1a4463e0b573933c18863f82983f4e9804e31a7c35ac568bb8</code></details> |
+| **Windows x64 (Chrome++)** | `158.0.8127.108` | N/A | — | [GitHub Release](https://v4.gh-proxy.org/https://github.com/vaesn/get-chrome-installer/releases/latest/download/x64_158.0.8127.108_chrome.7z) | N/A |
+| **Windows ARM64 (Chrome++)** | `158.0.8127.108` | N/A | — | [GitHub Release](https://v4.gh-proxy.org/https://github.com/vaesn/get-chrome-installer/releases/latest/download/arm64_158.0.8127.108_chrome.7z) | N/A |
 
 > 带 **(Chrome++)** 后缀的行为整合 [chrome_plus](https://github.com/Bush2021/chrome_plus) 的便携版 `.7z`，由本仓库工作流在版本更新时自动打包，仅随 Release 提供；`Size` / `SHA-256` 请以 Release 附件实际信息为准。
 
@@ -25,88 +25,88 @@
 
 ### Windows x64
 
-文件名：`x64_158.0.8127.89_chrome_installer_uncompressed.exe`
+文件名：`x64_158.0.8127.108_chrome_installer_uncompressed.exe`
 
 ```text
-e94768730a55bfe698d65899a9aa43d498a8816e7ce3b307bd9d07ac230a9371
+40f774f330cd4a5bb80bfb503219cecb3181016920d806da180786f44f9e7dfe
 ```
 
 PowerShell（在文件所在目录执行）：
 
 ```powershell
-Get-FileHash .\x64_158.0.8127.89_chrome_installer_uncompressed.exe -Algorithm SHA256
+Get-FileHash .\x64_158.0.8127.108_chrome_installer_uncompressed.exe -Algorithm SHA256
 ```
 
 CMD（可选）：
 
 ```bat
-certutil -hashfile x64_158.0.8127.89_chrome_installer_uncompressed.exe SHA256
+certutil -hashfile x64_158.0.8127.108_chrome_installer_uncompressed.exe SHA256
 ```
 
 ### Windows ARM64
 
-文件名：`arm64_158.0.8127.89_chrome_installer_uncompressed.exe`
+文件名：`arm64_158.0.8127.108_chrome_installer_uncompressed.exe`
 
 ```text
-587aaf6bc0be6a2e481534537af43d591764b2704b2cf029a6f7535b7fa8e643
+2372aea2544d526f1830aa9a40f22f04c76f30979e8ba8ec5cbf78abacf05024
 ```
 
 PowerShell（在文件所在目录执行）：
 
 ```powershell
-Get-FileHash .\arm64_158.0.8127.89_chrome_installer_uncompressed.exe -Algorithm SHA256
+Get-FileHash .\arm64_158.0.8127.108_chrome_installer_uncompressed.exe -Algorithm SHA256
 ```
 
 CMD（可选）：
 
 ```bat
-certutil -hashfile arm64_158.0.8127.89_chrome_installer_uncompressed.exe SHA256
+certutil -hashfile arm64_158.0.8127.108_chrome_installer_uncompressed.exe SHA256
 ```
 
 ### macOS x64
 
-文件名：`x64_GoogleChrome-158.0.8127.89.dmg`
+文件名：`x64_GoogleChrome-158.0.8127.108.dmg`
 
 ```text
-f54426133e03ea9bf8dfd2d0f9226265fba2974dddc26e8bf99cf2890de6821e
+425f7b5d01b23b1a4463e0b573933c18863f82983f4e9804e31a7c35ac568bb8
 ```
 
 macOS / Linux：
 
 ```bash
-shasum -a 256 x64_GoogleChrome-158.0.8127.89.dmg
+shasum -a 256 x64_GoogleChrome-158.0.8127.108.dmg
 ```
 
 ### Windows x64 (Chrome++)
 
-文件名：`x64_158.0.8127.89_chrome.7z`（由工作流整合 [chrome_plus](https://github.com/Bush2021/chrome_plus) 自动生成，SHA-256 以 Release 附件实际下载结果为准）
+文件名：`x64_158.0.8127.108_chrome.7z`（由工作流整合 [chrome_plus](https://github.com/Bush2021/chrome_plus) 自动生成，SHA-256 以 Release 附件实际下载结果为准）
 
 PowerShell（在文件所在目录执行）：
 
 ```powershell
-Get-FileHash .\x64_158.0.8127.89_chrome.7z -Algorithm SHA256
+Get-FileHash .\x64_158.0.8127.108_chrome.7z -Algorithm SHA256
 ```
 
 CMD（可选）：
 
 ```bat
-certutil -hashfile x64_158.0.8127.89_chrome.7z SHA256
+certutil -hashfile x64_158.0.8127.108_chrome.7z SHA256
 ```
 
 ### Windows ARM64 (Chrome++)
 
-文件名：`arm64_158.0.8127.89_chrome.7z`（由工作流整合 [chrome_plus](https://github.com/Bush2021/chrome_plus) 自动生成，SHA-256 以 Release 附件实际下载结果为准）
+文件名：`arm64_158.0.8127.108_chrome.7z`（由工作流整合 [chrome_plus](https://github.com/Bush2021/chrome_plus) 自动生成，SHA-256 以 Release 附件实际下载结果为准）
 
 PowerShell（在文件所在目录执行）：
 
 ```powershell
-Get-FileHash .\arm64_158.0.8127.89_chrome.7z -Algorithm SHA256
+Get-FileHash .\arm64_158.0.8127.108_chrome.7z -Algorithm SHA256
 ```
 
 CMD（可选）：
 
 ```bat
-certutil -hashfile arm64_158.0.8127.89_chrome.7z SHA256
+certutil -hashfile arm64_158.0.8127.108_chrome.7z SHA256
 ```
 
 </details>
